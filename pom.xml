@@ -54,7 +54,7 @@
 				<artifactId>spring-boot-maven-plugin</artifactId>
 			</plugin>
 		</plugins>
-		<finalName>Jenkinsnew</finalName>
+		<finalName>jenkinsnew</finalName>
 	</build>
 
 </project>

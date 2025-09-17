@@ -1,3 +1,3 @@
 FROM eclipse-temurin:17
-COPY target/Jenkinsnew.jar Jenkinsnew.jar
-CMD ["java","-jar","Jenkinsnew.jar"]
+COPY target/jenkinsnew.jar jenkinsnew.jar
+CMD ["java","-jar","jenkinsnew.jar"]
